@@ -236,16 +236,11 @@ All metrics are logged and versioned using MLflow for traceability and auditabil
 ## Future Extensions
 
 - Online A/B testing with live traffic routing
-- Data drift and concept drift detection
-- SHAP-based model explainability
-- Feature store integration
 - Real-time monitoring dashboards
 
 ---
 
-## License and Attribution
 
-This project is built using open-source tools and libraries. Any external code or references are credited in accordance with their respective licenses.
 
 ---
 
