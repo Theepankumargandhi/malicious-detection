@@ -239,11 +239,3 @@ All metrics are logged and versioned using MLflow for traceability and auditabil
 - Real-time monitoring dashboards
 
 ---
-
-
-
----
-
-## Contact
-
-For questions, contributions, or collaboration opportunities, feel free to reac
